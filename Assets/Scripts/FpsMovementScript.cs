@@ -58,7 +58,11 @@ public class FpsMovementScript : MonoBehaviour
         var finalMove = move * currentSpeed;
         finalMove.y = _verticalVelocity;
 
-         _characterController.Move(finalMove * Time.deltaTime);
+        //Footstep Sound
+        //if (finalMove != Vector3.zero) AudioManager.instance.footStepOn();
+        //else AudioManager.instance.footStepOff();
+
+        _characterController.Move(finalMove * Time.deltaTime);
     }
 
     private void HandleGravity()
