@@ -854,7 +854,6 @@ GameObject:
   - component: {fileID: 434143927}
   - component: {fileID: 434143926}
   - component: {fileID: 434143929}
-  - component: {fileID: 434143928}
   m_Layer: 0
   m_Name: AudioManager
   m_TagString: Untagged
@@ -874,8 +873,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f67c7a06e5d5bc3469e9317c01564676, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AudioManager
+  source: {fileID: 0}
   sfx: {fileID: 7822427282294767064, guid: 5e2f43945f93bdc479b37d88360f0810, type: 2}
   music: {fileID: -2836277453814135445, guid: 5e2f43945f93bdc479b37d88360f0810, type: 2}
+  footstepSoundManager:
+    aSource: {fileID: 434143929}
 --- !u!4 &434143927
 Transform:
   m_ObjectHideFlags: 0
@@ -891,18 +893,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &434143928
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 434143925}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 5c4d78989b4d9f64dafb4e836dd6a8d2, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::FootstepSoundManager
 --- !u!82 &434143929
 AudioSource:
   m_ObjectHideFlags: 0
@@ -915,7 +905,7 @@ AudioSource:
   OutputAudioMixerGroup: {fileID: 0}
   m_audioClip: {fileID: 0}
   m_Resource: {fileID: 8300000, guid: c716ae27e5eaad84dbe147e32e4c1c83, type: 3}
-  m_PlayOnAwake: 0
+  m_PlayOnAwake: 1
   m_Volume: 0.5
   m_Pitch: 1
   Loop: 1
@@ -1030,13 +1020,13 @@ AudioSource:
   m_audioClip: {fileID: 0}
   m_Resource: {fileID: 8300000, guid: 02de2d958e008ac43b1e01440711aa82, type: 3}
   m_PlayOnAwake: 1
-  m_Volume: 0.66
+  m_Volume: 0.508
   m_Pitch: 1
   Loop: 1
   Mute: 0
   Spatialize: 0
   SpatializePostEffects: 0
-  Priority: 128
+  Priority: 122
   DopplerLevel: 1
   MinDistance: 1
   MaxDistance: 500

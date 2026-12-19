@@ -1,12 +1,27 @@
 using UnityEngine;
 using UnityEngine.Audio;
 
-public class AudioManager : MonoBehaviour
+[System.Serializable]
+public class FootstepSoundManager 
+{
+    [SerializeField] private AudioSource aSource;
+
+    public void pauseStep()
+    {
+        aSource.mute = true;
+    }
+
+    public void resumeStep()
+    {
+        aSource.mute = false;
+    }
+}
+
+public class AudioManager : MonoBehaviour 
 {
     public static AudioManager instance;
     [SerializeField] private AudioSource source;
     public AudioMixerGroup sfx, music;
-
 
     [SerializeField] private FootstepSoundManager footstepSoundManager;
 

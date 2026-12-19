@@ -1,7 +1,7 @@
 using UnityEngine;
 
 [RequireComponent (typeof(AudioSource))]
-public class FootstepSoundManager : MonoBehaviour
+public class FootstepSoundManager1 : MonoBehaviour
 {
     private AudioSource aSource;
 

@@ -57,10 +57,9 @@ public class FpsMovementScript : MonoBehaviour
         var currentSpeed = walkSpeed;
         var finalMove = move * currentSpeed;
         finalMove.y = _verticalVelocity;
-
-        //Footstep Sound
-        //if (finalMove != Vector3.zero) AudioManager.instance.footStepOn();
-        //else AudioManager.instance.footStepOff();
+         
+        if (finalMove.x != 0) AudioManager.instance.footStepOn();
+        else AudioManager.instance.footStepOff();
 
         _characterController.Move(finalMove * Time.deltaTime);
     }
